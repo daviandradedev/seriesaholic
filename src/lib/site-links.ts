@@ -1,0 +1,7 @@
+export const PORTFOLIO_URL = "https://daviandrade.dev";
+export const CONTACT_URL = "https://daviandrade.dev/contact";
+export const LINKEDIN_URL = "https://linkedin.com/in/daviandradedev";
+export const GITHUB_URL = "https://github.com/daviandradedev";
+export const INSTAGRAM_URL = "https://instagram.com/daviandradedev";
+export const WHATSAPP_URL = "https://wa.me/5583993165070";
+export const EMAIL_URL = "mailto:daviandrade.dev@gmail.com";
